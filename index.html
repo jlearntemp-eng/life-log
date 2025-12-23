@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Life Log</title>
+
+  <link rel="manifest" href="manifest.json">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      padding: 16px;
+      background: #ffffff;
+    }
+    h1 {
+      text-align: center;
+    }
+    select, textarea, button {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      font-size: 16px;
+    }
+    button {
+      background: #000;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Life Log</h1>
+
+  <select id="category">
+    <option value="">Select Category</option>
+    <option>Spiritual</option>
+    <option>Workout</option>
+    <option>Nutrition</option>
+    <option>Golf</option>
+    <option>Cognitive</option>
+    <option>Noble</option>
+  </select>
+
+  <textarea id="notes" rows="6" placeholder="Enter details…"></textarea>
+
+  <button onclick="saveEntry()">Save Entry</button>
+  <button onclick="exportLogs()">Export Logs</button>
+
+  <p id="status"></p>
+
+  <script src="app.js"></script>
+</body>
+</html>
